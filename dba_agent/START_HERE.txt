@@ -1,0 +1,72 @@
+╔═══════════════════════════════════════════════════════════════════╗
+║                                                                   ║
+║          🎯 DBA Command Executor via Natural Language 🎯          ║
+║                                                                   ║
+║              "You speak → Agent executes safely"                 ║
+║                                                                   ║
+╚═══════════════════════════════════════════════════════════════════╝
+
+✨ WHAT IS THIS?
+
+Transform database administration with natural language commands!
+Say "Kill idle sessions older than 30 minutes" and the agent does it.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+🚀 QUICK START (3 STEPS)
+
+1. Install dependencies:
+   pip install -r requirements.txt
+
+2. Set your OpenAI API key:
+   export OPENAI_API_KEY='your-key-here'
+
+3. Run the interactive CLI:
+   python cli.py
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+💬 TRY THESE COMMANDS
+
+Once running, say:
+• "Show all active database connections"
+• "Kill idle sessions older than 30 minutes"  
+• "Show me which queries are blocking others"
+• "Copy data from users to backup limit 100"
+• "Show the top 10 largest tables"
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+📚 DOCUMENTATION
+
+Read these in order:
+1. WELCOME.md        - Start here! Overview and examples
+2. QUICKSTART.md     - 5-minute setup guide  
+3. README.md         - Full documentation
+4. ARCHITECTURE.md   - How it works
+5. demo.ipynb        - Interactive tutorial
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+🎯 KEY FEATURES
+
+✅ Natural language → SQL conversion
+✅ PostgreSQL & MySQL support
+✅ Safety validation (blocks dangerous ops)
+✅ Audit logging (tracks everything)
+✅ Demo mode (no database needed)
+✅ Risk assessment (low/medium/high)
+✅ Confirmation prompts (for dangerous ops)
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+🆘 NEED HELP?
+
+Emergency? → examples/emergency_response.py
+Examples?  → python examples/example_usage.py
+Testing?   → python cli.py (select Demo mode)
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Ready? Run:  python cli.py
+

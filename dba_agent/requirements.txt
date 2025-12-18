@@ -1,0 +1,14 @@
+# Core dependencies
+openai>=1.54.0
+python-dotenv>=1.0.0
+
+# Database connectors
+psycopg2-binary>=2.9.9
+mysql-connector-python>=8.3.0
+
+# CLI and UI
+rich>=13.7.0
+prompt-toolkit>=3.0.43
+
+# Optional but recommended
+pydantic>=2.5.0
